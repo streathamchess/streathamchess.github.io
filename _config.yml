@@ -9,10 +9,8 @@ exclude:
   - .notes
   - rakefile
 markdown: kramdown
-gems:
-  - jekyll-sitemap
 plugins:
-  - jekyll-seo-tag
+  - jekyll-sitemap
 defaults:
   -
     scope:

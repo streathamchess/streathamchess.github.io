@@ -5,7 +5,7 @@ layout: default
 
 ### Streatham & Brixton Chess Club Privacy Policy Concerning the Use of Personal Data
 
-[Streatham and Brixton Chess Club](http://streathamchess.org/) has its home match venue at Streatham Library SW16 1PN. 
+[Streatham and Brixton Chess Club](https://streathamchess.org/) has its home match venue at Streatham Library SW16 1PN.
 
 We are committed to protecting and respecting your privacy.
 
