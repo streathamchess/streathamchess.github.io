@@ -29,7 +29,7 @@
       target = href.slice(0, href.indexOf(':')); // "mailto" or "tel" only, never the address or number
     } else if (/(^|\/)contact\.html/.test(href)) {
       name = 'contact_click';
-    } else if (/google\.com\/maps|\/about\/venues\.html#whitelion/.test(href)) {
+    } else if (/google\.com\/maps|\/about\/venues\.html#(streatham-library|whitelion)/.test(href)) {
       name = 'directions_click';
     } else if (/(^|\/)join\.html/.test(href)) {
       name = 'join_cta_click';

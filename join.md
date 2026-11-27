@@ -15,7 +15,7 @@ description: "Turn up free any Tuesday at Streatham Library, or join for league 
 {% include image.html url="/assets/chessart/boileauchess.jpg" description="[Two men playing chess](https://streathambrixtonchess.blogspot.com/2008/08/chess-in-art-xi.html) – wood sculpture by the Canadian artist Alain Boileau. " %}
 </div>
 
-Anyone can join our Tuesday afternoon [Streatham Library chess group](/about/venues.html#whitelion) and there’s nothing
+Anyone can join our Tuesday afternoon [Streatham Library chess group](/about/venues.html#streatham-library) and there’s nothing
 to pay. If it’s full-on, league chess that you want, you can choose one of two membership
 options to suit you – an annual subscription or a game fee.
 

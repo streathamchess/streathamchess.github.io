@@ -7,7 +7,7 @@ description: "Drop-in chess Tuesdays 4.30-7.30pm at Streatham Library, 63 Streat
 
 <p class="lead-in">New here? Start with the free Tuesday session at Streatham Library; our league teams play across London.</p>
 
-<a name="whitelion"></a>
+<a id="streatham-library"></a><a id="whitelion"></a>
 
 ### Social Chess at Streatham Library
 
