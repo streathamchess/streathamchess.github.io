@@ -3,6 +3,14 @@
  "source": "https://rating.englishchess.org.uk/players/list?club_code=7152",
  "players": [
   {
+   "name": "Graeme N Buckley",
+   "title": "IM",
+   "code": "107599J",
+   "std": 2393,
+   "rapid": 2257,
+   "blitz": 2173
+  },
+  {
    "name": "Qixiang Han",
    "title": "FM",
    "code": "328538J",
