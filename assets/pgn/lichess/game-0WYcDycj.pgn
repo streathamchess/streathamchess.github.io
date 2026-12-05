@@ -1,0 +1,23 @@
+[Event "rated classical game"]
+[Site "https://lichess.org/game/0WYcDycj"]
+[Date "2026.11.03"]
+[Round "-"]
+[White "ColeG1964"]
+[Black "EastCoker"]
+[Result "0-1"]
+[GameId "0WYcDycj"]
+[UTCDate "2026.11.03"]
+[UTCTime "19:29:33"]
+[WhiteElo "2013"]
+[BlackElo "2112"]
+[WhiteRatingDiff "-9"]
+[BlackRatingDiff "+21"]
+[Variant "Standard"]
+[TimeControl "2700+15"]
+[ECO "B48"]
+[Opening "Sicilian Defense: Taimanov Variation, Bastrikov Variation, English Attack"]
+[Termination "Normal"]
+
+1. e4 c5 2. Nf3 e6 3. d4 cxd4 4. Nxd4 Nc6 5. Nc3 Qc7 6. Be3 a6 7. Qd2 Nf6 8. f3 b5 9. O-O-O Bb7 10. Nxc6 Bxc6 11. g4 b4 12. Ne2 d5 13. g5 Nd7 14. Nd4 Bb7 15. e5 Nxe5 16. f4 Nc4 17. Bxc4 dxc4 18. Rhf1 c3 19. Qf2 cxb2+ 20. Kb1 Bd5 21. Nb3 a5 22. Bb6 Qc6 23. f5 Bd6 24. g6 hxg6 25. fxe6 O-O 26. Qd2 fxe6 27. Bd4 a4 28. Rxf8+ Bxf8 29. Bxb2 axb3 30. cxb3 Be4+ 31. Ka1 Rxa2+ 0-1
+
+
