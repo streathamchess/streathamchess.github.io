@@ -1,6 +1,8 @@
 [Event "S&BCC Newsletter December 2026: Chapter 1 John Carlin win v Hadiki (Cavendish), London League Div 1 10 08"]
-[Date "2026.11.10"]
-[Result "*"]
+[Date "2026.10.08"]
+[White "John Carlin"]
+[Black "Hadiki"]
+[Result "1-0"]
 [Variant "Standard"]
 [ECO "B40"]
 [Opening "Sicilian Defense: Wing Gambit Deferred"]
@@ -12,6 +14,6 @@
 [UTCTime "21:21:56"]
 [Orientation "white"]
 
-1. e4 c5 2. Nf3 e6 3. b4 cxb4 4. d4 d5 5. e5 Nc6 6. a3 f5 7. axb4 Bxb4+ 8. c3 Be7 9. h3 Bd7 10. g4 g6 11. gxf5 { [%csl Ge6] } 11... exf5 12. Qb3 Na5 13. Qxd5 Bc6 14. Qxd8+ Bxd8 15. Nbd2 Rc8 16. Be2 Ne7 17. Ba3 b6 18. c4 Bxf3 19. Bxf3 Nxc4 20. Nxc4 Rxc4 21. d5 Nc8 22. d6 Rf4 23. Bc6+ Kf8 24. Bb7 Bh4 25. Bxc8 Rxf2 26. d7+ Kf7 27. e6+ { [%csl Gf7] } 27... Kg7 28. O-O-O Re2 29. Bb2+ Bf6 30. Bxf6+ Kxf6 31. d8=Q+ { 1-0 } *
+1. e4 c5 2. Nf3 e6 3. b4 cxb4 4. d4 d5 5. e5 Nc6 6. a3 f5 7. axb4 Bxb4+ 8. c3 Be7 9. h3 Bd7 10. g4 g6 11. gxf5 { [%csl Ge6] } 11... exf5 12. Qb3 Na5 13. Qxd5 Bc6 14. Qxd8+ Bxd8 15. Nbd2 Rc8 16. Be2 Ne7 17. Ba3 b6 18. c4 Bxf3 19. Bxf3 Nxc4 20. Nxc4 Rxc4 21. d5 Nc8 22. d6 Rf4 23. Bc6+ Kf8 24. Bb7 Bh4 25. Bxc8 Rxf2 26. d7+ Kf7 27. e6+ { [%csl Gf7] } 27... Kg7 28. O-O-O Re2 29. Bb2+ Bf6 30. Bxf6+ Kxf6 31. d8=Q+ 1-0
 
 
