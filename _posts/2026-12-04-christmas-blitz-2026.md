@@ -1,7 +1,7 @@
 ---
 title: "Chess at the Café: Christmas Blitz on Tuesday 15 December"
 author: Richard Tillett
-description: "Seven rounds of ECF-rated blitz, mince pies and mulled wine at St Thomas' Café on Tuesday 15 December (7.30pm). Plus a free rated standardplay game on Tuesday 8 December."
+description: "Seven rounds of ECF-rated blitz, mince pies and mulled wine at St Thomas' Café on Tuesday 15 December (7.30pm)."
 ---
 
 {% include image.html url="/assets/image_uploads/christmas-blitz-2026.jpg" description="Festive chess evening — artistic impression (not a photo of St Thomas' Café)." %}
@@ -25,14 +25,5 @@ All the mince pies you can eat, and we may even brew up some mulled wine: our **
 To reserve a place, get in touch with Richard Tillett via our [Club Contacts page](/contact.html) (email or text).
 
 St Thomas' Café is a 10-minute walk from Streatham Hill station, with regular buses along Streatham High Road (including from Brixton tube) and free street parking nearby — see [Where we play](/about/venues.html#woodfield-grove) for full travel details and an embedded map.
-
-### Prefer slow chess? Tuesday 8 December
-
-If longer games are more to your liking, there is also an opportunity on **Tuesday 8 December** to play an **ECF-rated standardplay game** at St Thomas' Café alongside a Croydon League match.
-
-* **Time control:** 75 minutes per player plus a 10-second increment per move.
-* **Entry:** Free — no entry fee.
-
-Just get in touch with Richard via our [Club Contacts page](/contact.html) if you would like to play.
 
 See the [Club Calendar](/calendar/) for other upcoming club nights and league fixtures.

@@ -16,7 +16,7 @@ description: "Free, friendly chess every Tuesday 4.30-7.30pm at Streatham Librar
 <div class="event-banner" role="region" aria-label="Upcoming club event">
 <p class="event-kicker">Upcoming event &middot; Chess at the Café</p>
 <p class="event-title"><a href="/2026/12/04/christmas-blitz-2026.html">Christmas Blitz &mdash; Tuesday 15 December</a></p>
-<p class="event-meta">7.30pm prompt at St Thomas&rsquo; Café (SW2 4XW). Seven rounds of ECF-rated blitz, mince pies and mulled wine (£3 members, £5 guests). Plus a free rated standardplay game on Tuesday 8 December.</p>
+<p class="event-meta">7.30pm prompt at St Thomas&rsquo; Café (SW2 4XW). Seven rounds of ECF-rated blitz, mince pies and mulled wine (£3 members, £5 guests).</p>
 <a class="btn btn-primary" href="/2026/12/04/christmas-blitz-2026.html">Full details &amp; how to enter</a>
 </div>
 
