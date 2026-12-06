@@ -7,7 +7,7 @@ description: "Free, friendly chess every Tuesday 4.30-7.30pm at Streatham Librar
 ---
 
 <div class="hidden-xs">
-{% include image.html url="/assets/chessart/soldier.jpg" description="Jean Metzinger, Soldat jouant aux échecs (Soldier at a Game of Chess)" %}
+{% include image.html url="/assets/chessart/carl-larsson-schackspelet.jpg" description="Carl Larsson, Schackspelet (The Chess Game), 1902" %}
 </div>
 
 {% include tuesday.html %}
@@ -21,7 +21,7 @@ description: "Free, friendly chess every Tuesday 4.30-7.30pm at Streatham Librar
 </div>
 
 <div class="visible-xs">
-{% include image.html url="/assets/chessart/soldier.jpg" description="Jean Metzinger, Soldat jouant aux échecs (Soldier at a Game of Chess)" %}
+{% include image.html url="/assets/chessart/carl-larsson-schackspelet.jpg" description="Carl Larsson, Schackspelet (The Chess Game), 1902" %}
 </div>
 
 You’ve arrived at Streatham & Brixton Chess Club’s website.
