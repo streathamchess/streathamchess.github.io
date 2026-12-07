@@ -1,13 +1,13 @@
 {
- "rating_list": "Nov 2026",
+ "rating_list": "Dec 2026",
  "source": "https://rating.englishchess.org.uk/players/list?club_code=7152",
  "players": [
   {
    "name": "Graeme N Buckley",
    "title": "IM",
    "code": "107599J",
-   "std": 2393,
-   "rapid": 2257,
+   "std": 2375,
+   "rapid": 2249,
    "blitz": 2173
   },
   {
@@ -16,29 +16,37 @@
    "code": "328538J",
    "std": 2373,
    "rapid": 2077,
-   "blitz": 2174
-  },
-  {
-   "name": "Venkataramanan Tiruchirapalli",
-   "title": "FM",
-   "code": "259449D",
-   "std": 2338,
-   "rapid": 2254,
-   "blitz": 2121
+   "blitz": 2236
   },
   {
    "name": "Peter D Lalic",
    "title": "CM",
    "code": "246586D",
-   "std": 2330,
+   "std": 2324,
    "rapid": 2202,
    "blitz": 2148
+  },
+  {
+   "name": "Tom R Chivers",
+   "title": "",
+   "code": "108333J",
+   "std": 2324,
+   "rapid": null,
+   "blitz": null
+  },
+  {
+   "name": "Venkataramanan Tiruchirapalli",
+   "title": "FM",
+   "code": "259449D",
+   "std": 2306,
+   "rapid": 2253,
+   "blitz": 2121
   },
   {
    "name": "John D Carlin",
    "title": "",
    "code": "107992L",
-   "std": 2253,
+   "std": 2256,
    "rapid": 2099,
    "blitz": 1925
   },
@@ -46,15 +54,7 @@
    "name": "Jeremy A Leake",
    "title": "",
    "code": "114205H",
-   "std": 2232,
-   "rapid": null,
-   "blitz": null
-  },
-  {
-   "name": "Tom R Chivers",
-   "title": "",
-   "code": "108333J",
-   "std": 2220,
+   "std": 2245,
    "rapid": null,
    "blitz": null
   },
@@ -62,7 +62,7 @@
    "name": "Philip J Makepeace",
    "title": "",
    "code": "182869B",
-   "std": 2215,
+   "std": 2194,
    "rapid": 2163,
    "blitz": 1958
   },
@@ -70,7 +70,7 @@
    "name": "Adam Fysh-Foskett",
    "title": "",
    "code": "144682E",
-   "std": 2202,
+   "std": 2193,
    "rapid": null,
    "blitz": null
   },
@@ -78,7 +78,7 @@
    "name": "Andrew M Stone",
    "title": "",
    "code": "119788F",
-   "std": 2179,
+   "std": 2187,
    "rapid": 2101,
    "blitz": null
   },
@@ -86,17 +86,17 @@
    "name": "Qixuan Han",
    "title": "",
    "code": "320977F",
-   "std": 2129,
+   "std": 2156,
    "rapid": 1889,
-   "blitz": 1887
+   "blitz": 1954
   },
   {
-   "name": "Graham DJ Keane",
-   "title": "",
-   "code": "127349J",
-   "std": 2123,
-   "rapid": 2028,
-   "blitz": 2119
+   "name": "Stephen C Ledger",
+   "title": "CM",
+   "code": "114228J",
+   "std": 2120,
+   "rapid": 2075,
+   "blitz": 2112
   },
   {
    "name": "James M G Toon",
@@ -107,12 +107,12 @@
    "blitz": null
   },
   {
-   "name": "Stephen C Ledger",
-   "title": "CM",
-   "code": "114228J",
-   "std": 2101,
-   "rapid": 2075,
-   "blitz": 2112
+   "name": "Graham DJ Keane",
+   "title": "",
+   "code": "127349J",
+   "std": 2111,
+   "rapid": 2028,
+   "blitz": 2119
   },
   {
    "name": "Akshat Kumar Bansal",
@@ -126,15 +126,15 @@
    "name": "Robin W Haldane",
    "title": "",
    "code": "111878L",
-   "std": 2060,
-   "rapid": 1948,
-   "blitz": 1909
+   "std": 2087,
+   "rapid": 1945,
+   "blitz": 1908
   },
   {
    "name": "John H Hodgson",
    "title": "",
    "code": "112796C",
-   "std": 2049,
+   "std": 2058,
    "rapid": 2091,
    "blitz": 1905
   },
@@ -158,7 +158,7 @@
    "name": "Charlie Pearson",
    "title": "",
    "code": "361031H",
-   "std": 2008,
+   "std": 1999,
    "rapid": 1883,
    "blitz": 1622
   },
@@ -190,7 +190,7 @@
    "name": "Samuel Durno",
    "title": "",
    "code": "246588H",
-   "std": 1957,
+   "std": 1969,
    "rapid": 1853,
    "blitz": null
   },
@@ -206,7 +206,7 @@
    "name": "Matthew S Tillett",
    "title": "",
    "code": "151631A",
-   "std": 1936,
+   "std": 1939,
    "rapid": 1859,
    "blitz": null
   },
@@ -215,14 +215,14 @@
    "title": "",
    "code": "379516A",
    "std": 1936,
-   "rapid": 1794,
-   "blitz": 1782
+   "rapid": 1792,
+   "blitz": 1781
   },
   {
    "name": "Antony C Hall",
    "title": "",
    "code": "111899H",
-   "std": 1926,
+   "std": 1931,
    "rapid": 1862,
    "blitz": 1897
   },
@@ -233,14 +233,6 @@
    "std": 1916,
    "rapid": null,
    "blitz": null
-  },
-  {
-   "name": "Tom Mayers",
-   "title": "",
-   "code": "376058D",
-   "std": 1911,
-   "rapid": 1758,
-   "blitz": 1764
   },
   {
    "name": "Karim S Reed",
@@ -254,9 +246,17 @@
    "name": "Kostyantyn Titorenko",
    "title": "",
    "code": "295485A",
-   "std": 1880,
+   "std": 1893,
    "rapid": 1939,
    "blitz": 1759
+  },
+  {
+   "name": "Tom Mayers",
+   "title": "",
+   "code": "376058D",
+   "std": 1884,
+   "rapid": 1758,
+   "blitz": 1763
   },
   {
    "name": "David Rees",
@@ -267,14 +267,6 @@
    "blitz": null
   },
   {
-   "name": "Jagdip TK Patel",
-   "title": "",
-   "code": "305039H",
-   "std": 1871,
-   "rapid": 1886,
-   "blitz": 1610
-  },
-  {
    "name": "Joseph Barr",
    "title": "",
    "code": "253181B",
@@ -283,11 +275,19 @@
    "blitz": 1662
   },
   {
+   "name": "Jagdip TK Patel",
+   "title": "",
+   "code": "305039H",
+   "std": 1860,
+   "rapid": 1886,
+   "blitz": 1610
+  },
+  {
    "name": "Martin G Smith",
    "title": "",
    "code": "171658L",
-   "std": 1852,
-   "rapid": 1770,
+   "std": 1836,
+   "rapid": 1776,
    "blitz": 1702
   },
   {
@@ -299,20 +299,20 @@
    "blitz": 1449
   },
   {
-   "name": "Peter Keetley",
-   "title": "",
-   "code": "231249K",
-   "std": 1822,
-   "rapid": 1677,
-   "blitz": null
-  },
-  {
    "name": "Ruairi Isaacs",
    "title": "",
    "code": "313384K",
    "std": 1817,
    "rapid": 1780,
    "blitz": 1648
+  },
+  {
+   "name": "Peter Keetley",
+   "title": "",
+   "code": "231249K",
+   "std": 1809,
+   "rapid": 1677,
+   "blitz": null
   },
   {
    "name": "Aniello Attianese",
@@ -326,33 +326,25 @@
    "name": "James Fox",
    "title": "",
    "code": "312869G",
-   "std": 1788,
+   "std": 1776,
    "rapid": 1780,
    "blitz": null
-  },
-  {
-   "name": "Anthony P Cullen",
-   "title": "CM",
-   "code": "109189L",
-   "std": 1779,
-   "rapid": null,
-   "blitz": null
-  },
-  {
-   "name": "Caelan Gopaldas",
-   "title": "",
-   "code": "357241K",
-   "std": 1759,
-   "rapid": 1522,
-   "blitz": 1485
   },
   {
    "name": "Austin Sopocko",
    "title": "",
    "code": "361740D",
-   "std": 1754,
+   "std": 1758,
    "rapid": 1713,
-   "blitz": 1660
+   "blitz": 1664
+  },
+  {
+   "name": "Caelan Gopaldas",
+   "title": "",
+   "code": "357241K",
+   "std": 1745,
+   "rapid": 1522,
+   "blitz": 1485
   },
   {
    "name": "Matthew C Evans-Young",
@@ -379,20 +371,20 @@
    "blitz": 1588
   },
   {
-   "name": "David A Varley",
-   "title": "",
-   "code": "162198B",
-   "std": 1714,
-   "rapid": 1736,
-   "blitz": null
-  },
-  {
    "name": "Thomas Corkhill",
    "title": "",
    "code": "384438K",
-   "std": 1707,
+   "std": 1721,
    "rapid": 1530,
-   "blitz": 1592
+   "blitz": 1591
+  },
+  {
+   "name": "David A Varley",
+   "title": "",
+   "code": "162198B",
+   "std": 1700,
+   "rapid": 1722,
+   "blitz": null
   },
   {
    "name": "Max W Williams",
@@ -414,7 +406,7 @@
    "name": "Chris PJ Bernard",
    "title": "",
    "code": "182369D",
-   "std": 1663,
+   "std": 1650,
    "rapid": 1597,
    "blitz": 1627
   },
@@ -443,20 +435,20 @@
    "blitz": null
   },
   {
+   "name": "Adan Muazam",
+   "title": "",
+   "code": "352947C",
+   "std": 1620,
+   "rapid": 1666,
+   "blitz": 1613
+  },
+  {
    "name": "Michael Chung",
    "title": "",
    "code": "320717B",
    "std": 1610,
    "rapid": 1556,
    "blitz": 1663
-  },
-  {
-   "name": "Adan Muazam",
-   "title": "",
-   "code": "352947C",
-   "std": 1608,
-   "rapid": 1670,
-   "blitz": 1613
   },
   {
    "name": "Henri Pascal",
@@ -495,16 +487,16 @@
    "title": "",
    "code": "309402K",
    "std": 1556,
-   "rapid": 1654,
+   "rapid": null,
    "blitz": 1708
   },
   {
-   "name": "Martin J Cowley",
+   "name": "Edward Mospan",
    "title": "",
-   "code": "108976G",
-   "std": 1545,
-   "rapid": null,
-   "blitz": null
+   "code": "256299G",
+   "std": 1541,
+   "rapid": 1343,
+   "blitz": 1507
   },
   {
    "name": "Bartosz Wojtowicz",
@@ -515,11 +507,19 @@
    "blitz": null
   },
   {
+   "name": "Martin J Cowley",
+   "title": "",
+   "code": "108976G",
+   "std": 1533,
+   "rapid": null,
+   "blitz": null
+  },
+  {
    "name": "Richard Tillett",
    "title": "",
    "code": "144171B",
    "std": 1532,
-   "rapid": 1462,
+   "rapid": 1453,
    "blitz": 1145
   },
   {
@@ -531,18 +531,10 @@
    "blitz": 1481
   },
   {
-   "name": "Edward Mospan",
-   "title": "",
-   "code": "256299G",
-   "std": 1515,
-   "rapid": 1343,
-   "blitz": 1507
-  },
-  {
    "name": "David Marshall",
    "title": "",
    "code": "356384E",
-   "std": 1507,
+   "std": 1498,
    "rapid": 1418,
    "blitz": 1431
   },
@@ -550,7 +542,7 @@
    "name": "Harry Barton",
    "title": "",
    "code": "387312C",
-   "std": 1505,
+   "std": 1478,
    "rapid": 1492,
    "blitz": 1428
   },
@@ -558,7 +550,7 @@
    "name": "John Shortt",
    "title": "",
    "code": "182406F",
-   "std": 1495,
+   "std": 1475,
    "rapid": 1268,
    "blitz": 1286
   },
@@ -566,7 +558,7 @@
    "name": "Nimrod Maniv",
    "title": "",
    "code": "376292A",
-   "std": 1462,
+   "std": 1463,
    "rapid": 1435,
    "blitz": null
   },
@@ -587,6 +579,14 @@
    "blitz": 1329
   },
   {
+   "name": "Rufus Stones",
+   "title": "",
+   "code": "392493C",
+   "std": 1447,
+   "rapid": null,
+   "blitz": 1595
+  },
+  {
    "name": "Sam Lawrence",
    "title": "",
    "code": "314838F",
@@ -595,20 +595,20 @@
    "blitz": null
   },
   {
-   "name": "Benjamin Crouch",
-   "title": "",
-   "code": "350340K",
-   "std": 1428,
-   "rapid": 1392,
-   "blitz": null
-  },
-  {
    "name": "Oscar Waller",
    "title": "",
    "code": "372247J",
    "std": 1424,
-   "rapid": 1326,
+   "rapid": 1354,
    "blitz": 1526
+  },
+  {
+   "name": "Benjamin Crouch",
+   "title": "",
+   "code": "350340K",
+   "std": 1421,
+   "rapid": 1390,
+   "blitz": null
   },
   {
    "name": "Michael Ngulube",
@@ -680,6 +680,14 @@
    "code": "390066G",
    "std": 1223,
    "rapid": null,
+   "blitz": null
+  },
+  {
+   "name": "Chris Dyke",
+   "title": "",
+   "code": "393145G",
+   "std": null,
+   "rapid": 1751,
    "blitz": null
   },
   {
@@ -835,20 +843,20 @@
    "blitz": null
   },
   {
+   "name": "Zafar Iqbal",
+   "title": "",
+   "code": "294020G",
+   "std": null,
+   "rapid": null,
+   "blitz": 1881
+  },
+  {
    "name": "Eitel Tchapdeu",
    "title": "",
    "code": "381699A",
    "std": null,
    "rapid": null,
    "blitz": 1596
-  },
-  {
-   "name": "Rufus Stones",
-   "title": "",
-   "code": "392493C",
-   "std": null,
-   "rapid": null,
-   "blitz": 1595
   },
   {
    "name": "Patrick Christian",
