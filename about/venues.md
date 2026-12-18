@@ -44,7 +44,7 @@ control is 45 minutes with a 15 second increment after each move, so games typic
 
 ### Chess in Central London
 
-{% include image.html url="/assets/photos/central-london.jpg" description="A London League match" %}
+{% include image.html url="/assets/photos/st-margarets-hall-1024.jpg" description="A London League match at St Margaret's Hall." %}
 
 You don't have to live in the Streatham or Brixton areas to play for us -- many of our members live north of the river or outside London.
 Playing in central London is convenient and offers high-quality competitive chess. In fact, we play more league chess in central London
